@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:24:28.852Z",
+  "updatedAt": "2026-11-29T20:29:24.869Z",
   "mode": "automated-sync",
   "freshness": {
     "status": "live_or_cached",
@@ -10,17 +10,17 @@
     "apiFootball": {
       "status": "error",
       "label": "HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;site&#46;api&#46;espn&#46;com&#47;apis&#47;site&#47;v2&#47;sports&#47;soccer&#47;en",
-      "remainingQuota": 99
+      "remainingQuota": 98
     },
     "apiSportsCricket": {
       "status": "error",
       "label": "API-Sports Cricket failed across 3 endpoints: https://v1.cricket.api-sports.io live: fetch failed | https://v1.cricket.api-sports.io fixtures: fetch failed | https://v3.cricket.api-sports.io live: fetch failed | https://v3.cricket.api-sports.io fixtures: fetch failed | https://v2.cricket.api-sports.io live: fetch failed | https://v2.cricket.api-sports.io fixtures: fetch failed",
-      "remainingQuota": 97
+      "remainingQuota": 94
     },
     "basketball": {
       "status": "error",
       "label": "HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;site&#46;api&#46;espn&#46;com&#47;apis&#47;site&#47;v2&#47;sports&#47;basketball&#4",
-      "remainingQuota": 99
+      "remainingQuota": 98
     },
     "jolpicaF1": {
       "status": "ok",
@@ -30,17 +30,17 @@
   },
   "liveCards": [
     {
-      "id": "f1-22",
+      "id": "f1-23",
       "sport": "F1",
       "league": "Formula 1",
       "status": "NEXT",
-      "clock": "2026-11-29",
-      "home": "Qatar Grand Prix",
-      "away": "Lusail International Circuit",
-      "homeScore": "R22",
-      "awayScore": "16:00:00 UTC",
+      "clock": "2026-12-06",
+      "home": "Abu Dhabi Grand Prix",
+      "away": "Yas Marina Circuit",
+      "homeScore": "R23",
+      "awayScore": "13:00:00 UTC",
       "accent": "f1",
-      "note": "Lusail, Qatar",
+      "note": "Abu Dhabi, UAE",
       "source": "jolpica"
     },
     {
@@ -326,7 +326,7 @@
       "league": "Formula 1",
       "home": "Qatar Grand Prix",
       "away": "Lusail International Circuit",
-      "status": "Scheduled",
+      "status": "Completed",
       "source": "jolpica"
     },
     {
@@ -346,10 +346,10 @@
       {
         "rank": 1,
         "team": "Andrea Kimi Antonelli",
-        "played": "9",
-        "wins": "9",
+        "played": "10",
+        "wins": "10",
         "losses": "-",
-        "points": "402",
+        "points": "427",
         "note": "Mercedes"
       },
       {
@@ -358,26 +358,26 @@
         "played": "4",
         "wins": "4",
         "losses": "-",
-        "points": "304",
+        "points": "316",
         "note": "Red Bull"
       },
       {
         "rank": 3,
-        "team": "Lewis Hamilton",
-        "played": "1",
-        "wins": "1",
-        "losses": "-",
-        "points": "267",
-        "note": "Ferrari"
-      },
-      {
-        "rank": 4,
         "team": "George Russell",
         "played": "3",
         "wins": "3",
         "losses": "-",
-        "points": "264",
+        "points": "282",
         "note": "Mercedes"
+      },
+      {
+        "rank": 4,
+        "team": "Lewis Hamilton",
+        "played": "1",
+        "wins": "1",
+        "losses": "-",
+        "points": "275",
+        "note": "Ferrari"
       },
       {
         "rank": 5,
@@ -385,7 +385,7 @@
         "played": "3",
         "wins": "3",
         "losses": "-",
-        "points": "264",
+        "points": "274",
         "note": "McLaren"
       },
       {
@@ -394,7 +394,7 @@
         "played": "1",
         "wins": "1",
         "losses": "-",
-        "points": "250",
+        "points": "256",
         "note": "Ferrari"
       },
       {
@@ -403,7 +403,7 @@
         "played": "0",
         "wins": "0",
         "losses": "-",
-        "points": "167",
+        "points": "182",
         "note": "McLaren"
       },
       {
@@ -412,7 +412,7 @@
         "played": "0",
         "wins": "0",
         "losses": "-",
-        "points": "122",
+        "points": "126",
         "note": "Red Bull"
       },
       {
@@ -421,7 +421,7 @@
         "played": "0",
         "wins": "0",
         "losses": "-",
-        "points": "89",
+        "points": "91",
         "note": "RB F1 Team"
       },
       {
@@ -486,63 +486,63 @@
         "name": "Andrea Kimi Antonelli",
         "team": "Mercedes",
         "metric": "Driver points",
-        "value": "402"
+        "value": "427"
       },
       {
         "rank": 2,
         "name": "Max Verstappen",
         "team": "Red Bull",
         "metric": "Driver points",
-        "value": "304"
+        "value": "316"
       },
       {
         "rank": 3,
-        "name": "Lewis Hamilton",
-        "team": "Ferrari",
-        "metric": "Driver points",
-        "value": "267"
-      },
-      {
-        "rank": 4,
         "name": "George Russell",
         "team": "Mercedes",
         "metric": "Driver points",
-        "value": "264"
+        "value": "282"
+      },
+      {
+        "rank": 4,
+        "name": "Lewis Hamilton",
+        "team": "Ferrari",
+        "metric": "Driver points",
+        "value": "275"
       },
       {
         "rank": 5,
         "name": "Lando Norris",
         "team": "McLaren",
         "metric": "Driver points",
-        "value": "264"
+        "value": "274"
       },
       {
         "rank": 6,
         "name": "Charles Leclerc",
         "team": "Ferrari",
         "metric": "Driver points",
-        "value": "250"
+        "value": "256"
       },
       {
         "rank": 7,
         "name": "Oscar Piastri",
         "team": "McLaren",
         "metric": "Driver points",
-        "value": "167"
+        "value": "182"
       },
       {
         "rank": 8,
         "name": "Isack Hadjar",
         "team": "Red Bull",
         "metric": "Driver points",
-        "value": "122"
+        "value": "126"
       },
       {
         "rank": 9,
         "name": "Liam Lawson",
         "team": "RB F1 Team",
         "metric": "Driver points",
-        "value": "89"
+        "value": "91"
       },
       {
         "rank": 10,
@@ -597,7 +597,7 @@
       "summary": "1/4 provider groups refreshed. ScorecardX now distinguishes live, cached, and provider states.",
       "url": "/about/",
       "source": "ScorecardX",
-      "publishedAt": "2026-11-29T07:24:28.852Z"
+      "publishedAt": "2026-11-29T20:29:24.869Z"
     }
   ]
 }

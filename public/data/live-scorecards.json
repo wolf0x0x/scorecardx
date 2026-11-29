@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-11-29T07:24:28.852Z",
+  "updatedAt": "2026-11-29T20:29:24.869Z",
   "cards": [
     {
-      "id": "f1-22",
+      "id": "f1-23",
       "sport": "F1",
       "league": "Formula 1",
       "status": "NEXT",
-      "clock": "2026-11-29",
-      "home": "Qatar Grand Prix",
-      "away": "Lusail International Circuit",
-      "homeScore": "R22",
-      "awayScore": "16:00:00 UTC",
+      "clock": "2026-12-06",
+      "home": "Abu Dhabi Grand Prix",
+      "away": "Yas Marina Circuit",
+      "homeScore": "R23",
+      "awayScore": "13:00:00 UTC",
       "accent": "f1",
-      "note": "Lusail, Qatar",
+      "note": "Abu Dhabi, UAE",
       "source": "jolpica"
     },
     {
