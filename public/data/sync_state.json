@@ -29,13 +29,13 @@
     }
   },
   "providerErrorStreaks": {
-    "apiFootball": 394,
-    "apiSportsCricket": 592,
-    "basketball": 394,
+    "apiFootball": 395,
+    "apiSportsCricket": 593,
+    "basketball": 395,
     "jolpicaF1": 0
   },
   "quota": {
-    "day": "2026-12-07",
+    "day": "2026-12-08",
     "providers": {
       "apiFootball": {
         "used": 1,
