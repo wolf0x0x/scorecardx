@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:49:06.594Z",
+  "updatedAt": "2027-01-01T06:50:59.905Z",
   "mode": "automated-sync",
   "freshness": {
     "status": "live_or_cached",
@@ -10,17 +10,17 @@
     "apiFootball": {
       "status": "error",
       "label": "HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;site&#46;api&#46;espn&#46;com&#47;apis&#47;site&#47;v2&#47;sports&#47;soccer&#47;en",
-      "remainingQuota": 98
+      "remainingQuota": 99
     },
     "apiSportsCricket": {
       "status": "error",
       "label": "API-Sports Cricket failed across 3 endpoints: https://v1.cricket.api-sports.io live: fetch failed | https://v1.cricket.api-sports.io fixtures: fetch failed | https://v3.cricket.api-sports.io live: fetch failed | https://v3.cricket.api-sports.io fixtures: fetch failed | https://v2.cricket.api-sports.io live: fetch failed | https://v2.cricket.api-sports.io fixtures: fetch failed",
-      "remainingQuota": 94
+      "remainingQuota": 97
     },
     "basketball": {
       "status": "error",
       "label": "HTTP 403 from https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;site&#46;api&#46;espn&#46;com&#47;apis&#47;site&#47;v2&#47;sports&#47;basketball&#4",
-      "remainingQuota": 98
+      "remainingQuota": 99
     },
     "jolpicaF1": {
       "status": "ok",
@@ -29,20 +29,6 @@
     }
   },
   "liveCards": [
-    {
-      "id": "f1-23",
-      "sport": "F1",
-      "league": "Formula 1",
-      "status": "NEXT",
-      "clock": "2026-12-06",
-      "home": "Abu Dhabi Grand Prix",
-      "away": "Yas Marina Circuit",
-      "homeScore": "R23",
-      "awayScore": "13:00:00 UTC",
-      "accent": "f1",
-      "note": "Abu Dhabi, UAE",
-      "source": "jolpica"
-    },
     {
       "id": "config-cricket",
       "sport": "Cricket",
@@ -86,354 +72,8 @@
       "source": "provider-status"
     }
   ],
-  "fixtures": [
-    {
-      "id": "f1-fixture-1",
-      "date": "2026-03-08",
-      "time": "04:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Australian Grand Prix",
-      "away": "Albert Park Grand Prix Circuit",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-2",
-      "date": "2026-03-15",
-      "time": "07:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Chinese Grand Prix",
-      "away": "Shanghai International Circuit",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-3",
-      "date": "2026-03-29",
-      "time": "05:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Japanese Grand Prix",
-      "away": "Suzuka Circuit",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-4",
-      "date": "2026-05-03",
-      "time": "20:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Miami Grand Prix",
-      "away": "Miami International Autodrome",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-5",
-      "date": "2026-05-24",
-      "time": "20:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Canadian Grand Prix",
-      "away": "Circuit Gilles Villeneuve",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-6",
-      "date": "2026-06-07",
-      "time": "13:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Monaco Grand Prix",
-      "away": "Circuit de Monaco",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-7",
-      "date": "2026-06-14",
-      "time": "13:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Barcelona Grand Prix",
-      "away": "Circuit de Barcelona-Catalunya",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-8",
-      "date": "2026-06-28",
-      "time": "13:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Austrian Grand Prix",
-      "away": "Red Bull Ring",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-9",
-      "date": "2026-07-05",
-      "time": "14:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "British Grand Prix",
-      "away": "Silverstone Circuit",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-10",
-      "date": "2026-07-19",
-      "time": "13:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Belgian Grand Prix",
-      "away": "Circuit de Spa-Francorchamps",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-11",
-      "date": "2026-07-26",
-      "time": "13:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Hungarian Grand Prix",
-      "away": "Hungaroring",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-12",
-      "date": "2026-08-23",
-      "time": "13:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Dutch Grand Prix",
-      "away": "Circuit Park Zandvoort",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-13",
-      "date": "2026-09-06",
-      "time": "13:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Italian Grand Prix",
-      "away": "Autodromo Nazionale di Monza",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-14",
-      "date": "2026-09-13",
-      "time": "13:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Spanish Grand Prix",
-      "away": "Madring",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-15",
-      "date": "2026-09-26",
-      "time": "11:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Azerbaijan Grand Prix",
-      "away": "Baku City Circuit",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-16",
-      "date": "2026-10-04",
-      "time": "07:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Bahrain Grand Prix in Malaysia",
-      "away": "Sepang International Circuit",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-17",
-      "date": "2026-10-11",
-      "time": "12:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Singapore Grand Prix",
-      "away": "Marina Bay Street Circuit",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-18",
-      "date": "2026-10-25",
-      "time": "20:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "United States Grand Prix",
-      "away": "Circuit of the Americas",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-19",
-      "date": "2026-11-01",
-      "time": "20:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Mexico City Grand Prix",
-      "away": "Autódromo Hermanos Rodríguez",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-20",
-      "date": "2026-11-08",
-      "time": "17:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Brazilian Grand Prix",
-      "away": "Autódromo José Carlos Pace",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-21",
-      "date": "2026-11-22",
-      "time": "04:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Las Vegas Grand Prix",
-      "away": "Las Vegas Strip Street Circuit",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-22",
-      "date": "2026-11-29",
-      "time": "16:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Qatar Grand Prix",
-      "away": "Lusail International Circuit",
-      "status": "Completed",
-      "source": "jolpica"
-    },
-    {
-      "id": "f1-fixture-23",
-      "date": "2026-12-06",
-      "time": "13:00:00Z",
-      "sport": "F1",
-      "league": "Formula 1",
-      "home": "Abu Dhabi Grand Prix",
-      "away": "Yas Marina Circuit",
-      "status": "Completed",
-      "source": "jolpica"
-    }
-  ],
+  "fixtures": [],
   "standings": {
-    "f1": [
-      {
-        "rank": 1,
-        "team": "Andrea Kimi Antonelli",
-        "played": "10",
-        "wins": "10",
-        "losses": "-",
-        "points": "442",
-        "note": "Mercedes"
-      },
-      {
-        "rank": 2,
-        "team": "Max Verstappen",
-        "played": "5",
-        "wins": "5",
-        "losses": "-",
-        "points": "341",
-        "note": "Red Bull"
-      },
-      {
-        "rank": 3,
-        "team": "George Russell",
-        "played": "3",
-        "wins": "3",
-        "losses": "-",
-        "points": "294",
-        "note": "Mercedes"
-      },
-      {
-        "rank": 4,
-        "team": "Lando Norris",
-        "played": "3",
-        "wins": "3",
-        "losses": "-",
-        "points": "284",
-        "note": "McLaren"
-      },
-      {
-        "rank": 5,
-        "team": "Lewis Hamilton",
-        "played": "1",
-        "wins": "1",
-        "losses": "-",
-        "points": "283",
-        "note": "Ferrari"
-      },
-      {
-        "rank": 6,
-        "team": "Charles Leclerc",
-        "played": "1",
-        "wins": "1",
-        "losses": "-",
-        "points": "262",
-        "note": "Ferrari"
-      },
-      {
-        "rank": 7,
-        "team": "Oscar Piastri",
-        "played": "0",
-        "wins": "0",
-        "losses": "-",
-        "points": "200",
-        "note": "McLaren"
-      },
-      {
-        "rank": 8,
-        "team": "Isack Hadjar",
-        "played": "0",
-        "wins": "0",
-        "losses": "-",
-        "points": "130",
-        "note": "Red Bull"
-      },
-      {
-        "rank": 9,
-        "team": "Liam Lawson",
-        "played": "0",
-        "wins": "0",
-        "losses": "-",
-        "points": "91",
-        "note": "RB F1 Team"
-      },
-      {
-        "rank": 10,
-        "team": "Pierre Gasly",
-        "played": "0",
-        "wins": "0",
-        "losses": "-",
-        "points": "54",
-        "note": "Alpine F1 Team"
-      }
-    ],
     "cricket": [
       {
         "rank": 1,
@@ -467,6 +107,17 @@
         "note": "Waiting for provider sync"
       }
     ],
+    "f1": [
+      {
+        "rank": 1,
+        "team": "F1 standings",
+        "played": "-",
+        "wins": "-",
+        "losses": "-",
+        "points": "-",
+        "note": "Waiting for provider sync"
+      }
+    ],
     "tennis": [
       {
         "rank": 1,
@@ -480,78 +131,6 @@
     ]
   },
   "playerStats": {
-    "f1": [
-      {
-        "rank": 1,
-        "name": "Andrea Kimi Antonelli",
-        "team": "Mercedes",
-        "metric": "Driver points",
-        "value": "442"
-      },
-      {
-        "rank": 2,
-        "name": "Max Verstappen",
-        "team": "Red Bull",
-        "metric": "Driver points",
-        "value": "341"
-      },
-      {
-        "rank": 3,
-        "name": "George Russell",
-        "team": "Mercedes",
-        "metric": "Driver points",
-        "value": "294"
-      },
-      {
-        "rank": 4,
-        "name": "Lando Norris",
-        "team": "McLaren",
-        "metric": "Driver points",
-        "value": "284"
-      },
-      {
-        "rank": 5,
-        "name": "Lewis Hamilton",
-        "team": "Ferrari",
-        "metric": "Driver points",
-        "value": "283"
-      },
-      {
-        "rank": 6,
-        "name": "Charles Leclerc",
-        "team": "Ferrari",
-        "metric": "Driver points",
-        "value": "262"
-      },
-      {
-        "rank": 7,
-        "name": "Oscar Piastri",
-        "team": "McLaren",
-        "metric": "Driver points",
-        "value": "200"
-      },
-      {
-        "rank": 8,
-        "name": "Isack Hadjar",
-        "team": "Red Bull",
-        "metric": "Driver points",
-        "value": "130"
-      },
-      {
-        "rank": 9,
-        "name": "Liam Lawson",
-        "team": "RB F1 Team",
-        "metric": "Driver points",
-        "value": "91"
-      },
-      {
-        "rank": 10,
-        "name": "Pierre Gasly",
-        "team": "Alpine F1 Team",
-        "metric": "Driver points",
-        "value": "54"
-      }
-    ],
     "cricket": [
       {
         "rank": 1,
@@ -579,6 +158,15 @@
         "value": "-"
       }
     ],
+    "f1": [
+      {
+        "rank": 1,
+        "name": "F1 leaders",
+        "team": "ScorecardX",
+        "metric": "Waiting for provider sync",
+        "value": "-"
+      }
+    ],
     "tennis": [
       {
         "rank": 1,
@@ -597,7 +185,7 @@
       "summary": "1/4 provider groups refreshed. ScorecardX now distinguishes live, cached, and provider states.",
       "url": "/about/",
       "source": "ScorecardX",
-      "publishedAt": "2026-12-31T19:49:06.594Z"
+      "publishedAt": "2027-01-01T06:50:59.905Z"
     }
   ]
 }

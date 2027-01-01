@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-31T19:49:06.594Z",
+  "updatedAt": "2027-01-01T06:50:59.905Z",
   "cards": [
-    {
-      "id": "f1-23",
-      "sport": "F1",
-      "league": "Formula 1",
-      "status": "NEXT",
-      "clock": "2026-12-06",
-      "home": "Abu Dhabi Grand Prix",
-      "away": "Yas Marina Circuit",
-      "homeScore": "R23",
-      "awayScore": "13:00:00 UTC",
-      "accent": "f1",
-      "note": "Abu Dhabi, UAE",
-      "source": "jolpica"
-    },
     {
       "id": "config-cricket",
       "sport": "Cricket",
